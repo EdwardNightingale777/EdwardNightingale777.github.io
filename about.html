@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chi siamo — Istanbul Kebab, Chiusi Scalo. La nostra storia, i nostri valori, la nostra passione per il cibo autentico." />
+  <title>Chi Siamo — Istanbul Kebab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">🥙</span>
+      <span class="logo-text">Istanbul <span>Kebab</span></span>
+    </a>
+
+    <button class="hamburger" aria-label="Menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html" class="active">Chi Siamo</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <div class="page-hero about-hero">
+    <h1>Chi Siamo</h1>
+    <p>Una storia di passione, tradizione e amore per il buon cibo</p>
+  </div>
+
+  <!-- ── LA NOSTRA STORIA ── -->
+  <section class="about-section">
+    <div class="about-grid">
+      <div class="about-photo-wrap">
+        <img src="assets/syed-hussaini-SbdKIToYH1c-unsplash.jpg" alt="Il nostro döner kebab allo spiedo" loading="lazy">
+      </div>
+      <div class="about-text">
+        <h2>La Nostra <span>Storia</span></h2>
+        <p>
+          Istanbul Kebab nasce dalla passione per la cucina turca e mediterranea autentica.
+          Con radici profonde nella tradizione culinaria di Istanbul, abbiamo portato il calore
+          e i sapori genuini dell'Oriente nel cuore di Chiusi Scalo.
+        </p>
+        <p>
+          Ogni giorno prepariamo i nostri piatti con cura artigianale: la carne viene selezionata
+          fresca ogni mattina, le salse preparate secondo ricette tradizionali di famiglia,
+          e il pane cotto fresco per garantire la migliore esperienza possibile.
+        </p>
+        <p>
+          Crediamo che un buon pasto possa unire le persone. Che siate di passaggio o clienti
+          abituali, da Istanbul Kebab troverete sempre un sorriso caloroso e cibo preparato
+          con vera dedizione.
+        </p>
+        <a href="menu.html" class="btn btn-primary" style="margin-top:1rem;">Scopri il Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── I NOSTRI VALORI ── -->
+  <section style="background:var(--light-gray); padding:4rem 1.5rem;">
+    <h2 class="section-title">I Nostri <span>Valori</span></h2>
+    <div class="divider"></div>
+    <p class="section-subtitle">Cosa ci rende diversi e perché i nostri clienti ci scelgono ogni giorno.</p>
+
+    <div class="values-grid">
+      <div class="value-item">
+        <div class="icon">🌿</div>
+        <h4>Freschezza</h4>
+        <p>Solo ingredienti freschi, selezionati ogni giorno. Nessun compromesso sulla qualità.</p>
+      </div>
+      <div class="value-item">
+        <div class="icon">🏺</div>
+        <h4>Tradizione</h4>
+        <p>Ricette autentiche tramandate di generazione in generazione dalla Turchia.</p>
+      </div>
+      <div class="value-item">
+        <div class="icon">❤️</div>
+        <h4>Passione</h4>
+        <p>Cuciniamo con il cuore perché amiamo quello che facciamo, e si sente nel sapore.</p>
+      </div>
+      <div class="value-item">
+        <div class="icon">🤝</div>
+        <h4>Accoglienza</h4>
+        <p>Ogni cliente è un ospite. Vogliamo che tu ti senta a casa da Istanbul Kebab.</p>
+      </div>
+      <div class="value-item">
+        <div class="icon">♻️</div>
+        <h4>Sostenibilità</h4>
+        <p>Utilizziamo imballaggi eco-compatibili e riduciamo gli sprechi alimentari.</p>
+      </div>
+      <div class="value-item">
+        <div class="icon">💰</div>
+        <h4>Onestà</h4>
+        <p>Prezzi trasparenti e porzioni generose. Il buon cibo non deve essere un lusso.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── IL TEAM ── -->
+  <section style="padding:4rem 1.5rem; background:var(--white);">
+    <h2 class="section-title">Il Nostro <span>Team</span></h2>
+    <div class="divider"></div>
+    <p class="section-subtitle">Persone appassionate che lavorano ogni giorno per offrirti il meglio.</p>
+
+    <div class="cards-grid" style="max-width:800px; margin:0 auto;">
+      <div class="card">
+        <span class="card-icon">👨‍🍳</span>
+        <h3>Lo Staff</h3>
+        <p>Il nostro team è formato da persone con anni di esperienza nella cucina turca e mediterranea, pronte a soddisfare ogni palato.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🫕</span>
+        <h3>La Cucina</h3>
+        <p>Uno spazio ordinato e pulito dove ogni piatto nasce con cura: dalla carne allo spiedo alle salse artigianali.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">😊</span>
+        <h3>Il Servizio</h3>
+        <p>Cordialità, rapidità e attenzione al cliente: il nostro obiettivo è che tu ritorni sempre con piacere.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ── -->
+  <div class="cta-strip">
+    <h2>Vieni a Trovarci! 📍</h2>
+    <p>Siamo in Via Roma 123, Chiusi Scalo — ti aspettiamo ogni giorno con tanta passione.</p>
+    <a href="contatti.html" class="btn btn-outline">Orari &amp; Mappa</a>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-logo">Istanbul <span>Kebab</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">Chi Siamo</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+    <p>📍 Via Roma 123, Chiusi Scalo, Siena</p>
+    <p style="margin-top:.5rem;">&copy; 2026 Istanbul Kebab — Tutti i diritti riservati</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

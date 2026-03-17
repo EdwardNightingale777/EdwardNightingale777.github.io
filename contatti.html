@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contatti Istanbul Kebab — Via Roma 123, Chiusi Scalo, Siena. Orari di apertura, telefono e mappa." />
+  <title>Contatti — Istanbul Kebab</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .badge {
+      display: inline-block;
+      background: var(--primary);
+      color: #fff;
+      font-size: .75rem;
+      font-weight: 700;
+      padding: .2rem .6rem;
+      border-radius: 20px;
+      margin-left: .4rem;
+      vertical-align: middle;
+    }
+
+    .open-now {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      font-weight: 600;
+      font-size: .95rem;
+      margin-top: 1rem;
+      padding: .5rem 1rem;
+      border-radius: 50px;
+      background: #e8f5e9;
+      color: #2e7d32;
+    }
+
+    .open-now .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #43a047;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50%       { opacity: .3; }
+    }
+
+    .social-links {
+      display: flex;
+      gap: 1rem;
+      margin-top: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .6rem 1.2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: .9rem;
+      transition: opacity .2s;
+    }
+
+    .social-btn:hover { opacity: .85; }
+
+    .social-btn.whatsapp { background: #25D366; color: #fff; }
+    .social-btn.facebook { background: #1877F2; color: #fff; }
+    .social-btn.instagram { background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color: #fff; }
+  </style>
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">🥙</span>
+      <span class="logo-text">Istanbul <span>Kebab</span></span>
+    </a>
+
+    <button class="hamburger" aria-label="Menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">Chi Siamo</a></li>
+      <li><a href="contatti.html" class="active">Contatti</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <div class="page-hero contact-hero">
+    <h1>Contatti</h1>
+    <p>Vieni a trovarci oppure chiamaci — siamo qui per te!</p>
+  </div>
+
+  <!-- ── CONTATTI PRINCIPALI ── -->
+  <section class="contact-section">
+    <div class="contact-grid">
+
+      <!-- INFO -->
+      <div class="contact-info">
+        <h2>Dove Siamo</h2>
+
+        <div class="info-item">
+          <span class="info-icon">📍</span>
+          <div class="info-text">
+            <h4>Indirizzo</h4>
+            <p>Via Roma 123<br>53040 Chiusi Scalo (SI)<br>Toscana, Italia</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">📞</span>
+          <div class="info-text">
+            <h4>Telefono</h4>
+            <a href="tel:+390578000000">0578 000000</a><br>
+            <a href="tel:+393200000000">+39 320 000 0000</a>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">✉️</span>
+          <div class="info-text">
+            <h4>Email</h4>
+            <a href="mailto:info@istanbulkebab.it">info@istanbulkebab.it</a>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <span class="info-icon">🕐</span>
+          <div class="info-text">
+            <h4>Orari di Apertura</h4>
+            <table class="orari-table">
+              <tr><td>Lunedì</td><td>11:30 – 14:30 &nbsp;/&nbsp; 18:00 – 23:00</td></tr>
+              <tr><td>Martedì</td><td>11:30 – 14:30 &nbsp;/&nbsp; 18:00 – 23:00</td></tr>
+              <tr><td>Mercoledì</td><td><em>Chiuso</em></td></tr>
+              <tr><td>Giovedì</td><td>11:30 – 14:30 &nbsp;/&nbsp; 18:00 – 23:00</td></tr>
+              <tr><td>Venerdì</td><td>11:30 – 14:30 &nbsp;/&nbsp; 18:00 – 23:30</td></tr>
+              <tr><td>Sabato</td><td>11:30 – 23:30 (continuato)</td></tr>
+              <tr><td>Domenica</td><td>12:00 – 23:00 (continuato)</td></tr>
+            </table>
+          </div>
+        </div>
+
+        <div class="open-now" id="openStatus">
+          <span class="dot"></span>
+          <span id="openText">Verificando orario…</span>
+        </div>
+
+        <!-- Social -->
+        <div class="social-links">
+          <a href="#" class="social-btn whatsapp">💬 WhatsApp</a>
+          <a href="#" class="social-btn facebook">📘 Facebook</a>
+          <a href="#" class="social-btn instagram">📸 Instagram</a>
+        </div>
+      </div>
+
+      <!-- MAPPA -->
+      <div>
+        <h2 style="margin-bottom:1rem;">Mappa</h2>
+        <div class="map-container">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=11.935%2C42.990%2C11.960%2C43.010&amp;layer=mapnik&amp;marker=43.000%2C11.947"
+            title="Posizione Istanbul Kebab — Chiusi Scalo"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <p style="margin-top:.8rem; font-size:.85rem; color:var(--gray);">
+          📌 Via Roma 123, Chiusi Scalo — clicca sulla mappa per aprire le indicazioni stradali.
+        </p>
+        <a
+          href="https://www.openstreetmap.org/?mlat=43.000&mlon=11.947#map=16/43.000/11.947"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+          style="margin-top:1rem; display:inline-block;">
+          🗺️ Apri la Mappa
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── COME RAGGIUNGERCI ── -->
+  <section style="background:var(--light-gray); padding:3.5rem 1.5rem;">
+    <h2 class="section-title">Come <span>Raggiungerci</span></h2>
+    <div class="divider"></div>
+
+    <div class="cards-grid" style="max-width:900px; margin:0 auto;">
+      <div class="card">
+        <span class="card-icon">🚗</span>
+        <h3>In Auto</h3>
+        <p>Siamo facilmente raggiungibili dall'uscita di Chiusi della A1. Parcheggio disponibile nelle vie adiacenti.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🚂</span>
+        <h3>In Treno</h3>
+        <p>La stazione di Chiusi-Chianciano Terme è a pochi minuti a piedi dal nostro locale.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon">🚶</span>
+        <h3>A Piedi</h3>
+        <p>Siamo nel centro di Chiusi Scalo, in Via Roma, facilmente raggiungibili dal centro del paese.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-logo">Istanbul <span>Kebab</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">Chi Siamo</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+    <p>📍 Via Roma 123, Chiusi Scalo, Siena</p>
+    <p style="margin-top:.5rem;">&copy; 2026 Istanbul Kebab — Tutti i diritti riservati</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    // Controllo apertura/chiusura in tempo reale
+    (function checkOpen() {
+      const now  = new Date();
+      const day  = now.getDay(); // 0=dom, 1=lun … 6=sab
+      const hour = now.getHours() + now.getMinutes() / 60;
+
+      // Orari: [apertura_pranzo, chiusura_pranzo, apertura_cena, chiusura_cena]
+      // null = giornata continuata (no pausa pranzo)
+      const schedule = {
+        1: [11.5, 14.5, 18, 23],      // lun
+        2: [11.5, 14.5, 18, 23],      // mar
+        3: null,                        // mer — chiuso
+        4: [11.5, 14.5, 18, 23],      // gio
+        5: [11.5, 14.5, 18, 23.5],    // ven
+        6: [11.5, null, null, 23.5],   // sab — continuato
+        0: [12,   null, null, 23],     // dom — continuato
+      };
+
+      const el = document.getElementById('openStatus');
+      const txt = document.getElementById('openText');
+      const s = schedule[day];
+
+      let open = false;
+      if (s === null) {
+        // chiuso tutto il giorno
+        open = false;
+      } else if (s[1] === null) {
+        // continuato
+        open = hour >= s[0] && hour < s[3];
+      } else {
+        // pausa pranzo
+        open = (hour >= s[0] && hour < s[1]) || (hour >= s[2] && hour < s[3]);
+      }
+
+      if (open) {
+        el.style.background = '#e8f5e9';
+        el.style.color = '#2e7d32';
+        el.querySelector('.dot').style.background = '#43a047';
+        txt.textContent = 'Aperto adesso!';
+      } else {
+        el.style.background = '#fce4ec';
+        el.style.color = '#c62828';
+        el.querySelector('.dot').style.background = '#e53935';
+        el.querySelector('.dot').style.animation = 'none';
+        txt.textContent = 'Attualmente chiuso';
+      }
+    })();
+  </script>
+</body>
+</html>

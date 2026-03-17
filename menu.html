@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Menu Istanbul Kebab — Chiusi Scalo. Kebab, piadine, panini, contorni e bibite." />
+  <title>Menu — Istanbul Kebab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">🥙</span>
+      <span class="logo-text">Istanbul <span>Kebab</span></span>
+    </a>
+
+    <button class="hamburger" aria-label="Menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html" class="active">Menu</a></li>
+      <li><a href="about.html">Chi Siamo</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <div class="page-hero menu-hero">
+    <h1>Il Nostro Menu</h1>
+    <p>Tutto preparato fresco ogni giorno — carne di qualità, sapori autentici</p>
+  </div>
+
+  <!-- ── MENU ITEMS ── -->
+  <div class="menu-section">
+
+    <!-- KEBAB -->
+    <div class="menu-category">
+      <h2>🥙 Kebab</h2>
+      <img src="assets/anima-visual-jhTzMj5aJQk-unsplash.jpg" alt="Kebab" class="menu-feature-img" loading="lazy">
+      <div class="menu-items">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Kebab Classico — Pollo</h4>
+            <p>Carne di pollo, insalata, pomodoro, cipolla, salsa bianca o piccante in pane arabo</p>
+          </div>
+          <div class="menu-item-price">€ 4,50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Kebab Classico — Bovino</h4>
+            <p>Carne di manzo/agnello, insalata, pomodoro, cipolla, salsa a scelta in pane arabo</p>
+          </div>
+          <div class="menu-item-price">€ 5,00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Kebab Misto</h4>
+            <p>Mix di pollo e bovino con tutte le verdure e doppia salsa</p>
+          </div>
+          <div class="menu-item-price">€ 5,50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Kebab Maxi</h4>
+            <p>Porzione abbondante con carne mista, verdure, formaggio fuso e salsa della casa</p>
+          </div>
+          <div class="menu-item-price">€ 7,00</div>
+        </div>
+        <div class="menu-item" style="position:relative;">
+          <img src="assets/anton-pQnsKWk5ljQ-unsplash.jpg" alt="Falafel" style="width:70px;height:70px;object-fit:cover;border-radius:8px;flex-shrink:0;" loading="lazy">
+          <div class="menu-item-info">
+            <h4>Kebab Vegetariano 🌱</h4>
+            <p>Falafel, insalata, pomodoro, hummus e salsa allo yogurt in pane arabo</p>
+          </div>
+          <div class="menu-item-price">€ 5,00</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PIADINE -->
+    <div class="menu-category">
+      <h2>🫓 Piadine</h2>
+      <div class="menu-items">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Piadina Pollo</h4>
+            <p>Piadina romagnola con pollo alla griglia, insalata, pomodoro e maionese</p>
+          </div>
+          <div class="menu-item-price">€ 5,00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Piadina Kebab</h4>
+            <p>Piadina con carne di kebab, verdure miste e salsa a scelta</p>
+          </div>
+          <div class="menu-item-price">€ 5,50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Piadina Mista</h4>
+            <p>Piadina con carne mista, funghi, peperoni grigliati e salsa piccante</p>
+          </div>
+          <div class="menu-item-price">€ 6,00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Piadina Speciale</h4>
+            <p>Carne mista, formaggio filante, verdure grigliate, salsa della casa</p>
+          </div>
+          <div class="menu-item-price">€ 6,50</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANINI & DURUM -->
+    <div class="menu-category">
+      <h2>🥖 Panini &amp; Dürüm</h2>
+      <div class="menu-items">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Dürüm Pollo</h4>
+            <p>Pane sottile arrotolato con pollo, verdure fresche e salsa bianca</p>
+          </div>
+          <div class="menu-item-price">€ 5,00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Dürüm Kebab</h4>
+            <p>Pane sottile con carne kebab, insalata, pomodoro e salsa a scelta</p>
+          </div>
+          <div class="menu-item-price">€ 5,50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Hamburger della Casa</h4>
+            <p>Burger di manzo, lattuga, pomodoro, cipolla, formaggio e salsa</p>
+          </div>
+          <div class="menu-item-price">€ 5,50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Panino Pollo Fritto</h4>
+            <p>Petto di pollo croccante fritto, insalata, salsa piccante o maionese</p>
+          </div>
+          <div class="menu-item-price">€ 5,00</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PIATTI -->
+    <div class="menu-category">
+      <h2>🍽️ Piatti</h2>
+      <div class="menu-items">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Piatto Kebab</h4>
+            <p>Carne di kebab su letto di riso basmati con insalata e salsa</p>
+          </div>
+          <div class="menu-item-price">€ 8,00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Piatto Misto</h4>
+            <p>Selezione di carni miste (pollo, bovino), riso, patatine e verdure grigliate</p>
+          </div>
+          <div class="menu-item-price">€ 10,00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Piatto Falafel 🌱</h4>
+            <p>Falafel croccanti con hummus, insalata tabbouleh e pane arabo</p>
+          </div>
+          <div class="menu-item-price">€ 8,00</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTORNI -->
+    <div class="menu-category">
+      <h2>🍟 Contorni</h2>
+      <img src="assets/logan-weaver-lgnwvr-qgZRZI-pKgM-unsplash.jpg" alt="Patatine Fritte" class="menu-feature-img" loading="lazy">
+      <div class="menu-items">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Patatine Fritte</h4>
+            <p>Patatine dorate e croccanti — piccola o grande</p>
+          </div>
+          <div class="menu-item-price">€ 2,50 / € 3,50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Anelli di Cipolla</h4>
+            <p>Anelli di cipolla fritti in pastella croccante</p>
+          </div>
+          <div class="menu-item-price">€ 3,00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Insalata Mista</h4>
+            <p>Insalata fresca con pomodori, cetrioli, olive e condimento</p>
+          </div>
+          <div class="menu-item-price">€ 3,00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Riso Basmati</h4>
+            <p>Riso profumato al vapore con spezie</p>
+          </div>
+          <div class="menu-item-price">€ 2,50</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SALSE -->
+    <div class="menu-category">
+      <h2>🫙 Salse</h2>
+      <div class="menu-items">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Salsa Bianca (Yogurt)</h4>
+            <p>Yogurt greco con aglio e erbe aromatiche</p>
+          </div>
+          <div class="menu-item-price">inclusa</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Salsa Piccante</h4>
+            <p>Salsa di peperoncini rossi speziata</p>
+          </div>
+          <div class="menu-item-price">inclusa</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Hummus</h4>
+            <p>Crema di ceci con tahina e limone</p>
+          </div>
+          <div class="menu-item-price">€ 1,50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Salsa Aglio e Limone</h4>
+            <p>Maionese all'aglio con succo di limone fresco</p>
+          </div>
+          <div class="menu-item-price">€ 1,00</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BIBITE -->
+    <div class="menu-category">
+      <h2>🥤 Bibite</h2>
+      <div class="menu-items">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Acqua (naturale / frizzante)</h4>
+            <p>Bottiglia da 500 ml</p>
+          </div>
+          <div class="menu-item-price">€ 1,00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Coca-Cola / Fanta / Sprite</h4>
+            <p>Lattina 330 ml</p>
+          </div>
+          <div class="menu-item-price">€ 2,00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Ayran</h4>
+            <p>Bevanda tradizionale turca a base di yogurt salato</p>
+          </div>
+          <div class="menu-item-price">€ 2,00</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Tè Turco (Çay)</h4>
+            <p>Tè nero tradizionale servito caldo in bicchierino</p>
+          </div>
+          <div class="menu-item-price">€ 1,50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Succhi di Frutta</h4>
+            <p>Vari gusti — arancia, pesca, pera</p>
+          </div>
+          <div class="menu-item-price">€ 2,00</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DOLCI -->
+    <div class="menu-category">
+      <h2>🍮 Dolci</h2>
+      <img src="assets/syed-f-hashemi-bGAPRnJITpQ-unsplash.jpg" alt="Baklava" class="menu-feature-img" loading="lazy">
+      <div class="menu-items">
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Baklava</h4>
+            <p>Dolce turco a strati di pasta fillo con pistacchi e sciroppo di miele</p>
+          </div>
+          <div class="menu-item-price">€ 2,50</div>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-info">
+            <h4>Künefe</h4>
+            <p>Dolce caldo con formaggio filante e sciroppo, decorato con pistacchi</p>
+          </div>
+          <div class="menu-item-price">€ 4,00</div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- /menu-section -->
+
+  <!-- ── NOTE ── -->
+  <div style="background:var(--light-gray); padding:2rem 1.5rem; text-align:center;">
+    <p style="color:var(--gray); font-size:.9rem;">
+      ⚠️ I prezzi potrebbero subire variazioni. Informate il nostro staff di eventuali allergie o intolleranze alimentari.<br>
+      🌱 Piatti vegetariani disponibili su richiesta.
+    </p>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-logo">Istanbul <span>Kebab</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">Chi Siamo</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+    <p>📍 Via Roma 123, Chiusi Scalo, Siena</p>
+    <p style="margin-top:.5rem;">&copy; 2026 Istanbul Kebab — Tutti i diritti riservati</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Istanbul Kebab — Il miglior kebab di Chiusi Scalo, Via Roma 123, Siena. Cucina turca e mediterranea autentica." />
+  <title>Istanbul Kebab — Chiusi Scalo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <span class="logo-icon">🥙</span>
+      <span class="logo-text">Istanbul <span>Kebab</span></span>
+    </a>
+
+    <button class="hamburger" aria-label="Menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">Chi Siamo</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="hero-emoji">🥙</span>
+      <h1>Benvenuto da<br><span>Istanbul Kebab</span></h1>
+      <p>Il gusto autentico della cucina turca nel cuore di Chiusi Scalo. Carne fresca, pane caldo e sapori mediterranei ogni giorno.</p>
+      <a href="menu.html" class="btn btn-primary">Scopri il Menu</a>
+      <a href="contatti.html" class="btn btn-outline">Vieni a Trovarci</a>
+    </div>
+  </section>
+
+  <!-- ── HIGHLIGHTS ── -->
+  <section class="highlights">
+    <h2 class="section-title">Perché Scegliere <span>Noi?</span></h2>
+    <div class="divider"></div>
+    <p class="section-subtitle">Qualità, freschezza e passione in ogni morso.</p>
+
+    <div class="feature-cards-grid">
+      <div class="feature-card" style="background-image: url('assets/zoshua-colah-WVoLfiKbYBQ-unsplash.jpg')">
+        <div class="feature-card-body">
+          <div class="feature-card-accent"></div>
+          <h3>Ingredienti Freschi</h3>
+          <p>Selezioniamo ogni giorno le migliori materie prime: carne di qualità, verdure fresche e salse preparate artigianalmente.</p>
+        </div>
+      </div>
+      <div class="feature-card" style="background-image: url('assets/syed-hussaini-SbdKIToYH1c-unsplash.jpg')">
+        <div class="feature-card-body">
+          <div class="feature-card-accent"></div>
+          <h3>Cotto al Momento</h3>
+          <p>La carne viene cotta e affettata davanti ai tuoi occhi per garantire il massimo della freschezza e del sapore.</p>
+        </div>
+      </div>
+      <div class="feature-card" style="background-image: url('assets/anima-visual-jhTzMj5aJQk-unsplash.jpg')">
+        <div class="feature-card-body">
+          <div class="feature-card-accent"></div>
+          <h3>Servizio Veloce</h3>
+          <p>Sappiamo che il tuo tempo è prezioso. Ordini preparati in pochi minuti, senza compromettere la qualità.</p>
+        </div>
+      </div>
+      <div class="feature-card" style="background-image: url('assets/syed-f-hashemi-bGAPRnJITpQ-unsplash.jpg')">
+        <div class="feature-card-body">
+          <div class="feature-card-accent"></div>
+          <h3>Prezzi Onesti</h3>
+          <p>Un ottimo pasto non deve costare una fortuna. Da Istanbul Kebab trovi qualità a prezzi accessibili per tutti.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MENU PREVIEW ── -->
+  <section style="background:#fff;">
+    <h2 class="section-title">I Nostri <span>Piatti</span></h2>
+    <div class="divider"></div>
+    <p class="section-subtitle">Una selezione dei nostri piatti più amati.</p>
+
+    <div class="photo-cards-grid">
+      <div class="photo-card">
+        <img src="assets/anima-visual-jhTzMj5aJQk-unsplash.jpg" alt="Kebab Classico" loading="lazy">
+        <div class="photo-card-body">
+          <h3>Kebab Classico</h3>
+          <p>Carne di pollo o bovino con insalata, pomodoro, cipolla e salsa a scelta in pane arabo.</p>
+          <a href="menu.html" class="card-link">Vedi nel menu →</a>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="assets/yoad-shejtman-sPmF7MNzdnU-unsplash.jpg" alt="Kebab in mano" loading="lazy">
+        <div class="photo-card-body">
+          <h3>Dürüm &amp; Piadina</h3>
+          <p>Pane sottile arrotolato o piadina croccante con carni grigliate, verdure fresche e salse della casa.</p>
+          <a href="menu.html" class="card-link">Vedi nel menu →</a>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="assets/logan-weaver-lgnwvr-qgZRZI-pKgM-unsplash.jpg" alt="Patatine Fritte" loading="lazy">
+        <div class="photo-card-body">
+          <h3>Patatine Fritte</h3>
+          <p>Patatine dorate e croccanti, il contorno perfetto per accompagnare ogni piatto.</p>
+          <a href="menu.html" class="card-link">Vedi nel menu →</a>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="assets/zoshua-colah-WVoLfiKbYBQ-unsplash.jpg" alt="Piatto Falafel" loading="lazy">
+        <div class="photo-card-body">
+          <h3>Piatto Falafel</h3>
+          <p>Falafel croccanti con hummus, ceci, verdure colorate e pane arabo — perfetto per i vegetariani.</p>
+          <a href="menu.html" class="card-link">Vedi nel menu →</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="menu.html" class="btn btn-primary">Vedi il Menu Completo</a>
+    </div>
+  </section>
+
+  <!-- ── CTA STRIP ── -->
+  <div class="cta-strip">
+    <h2>Dove Trovarci 📍</h2>
+    <p>Via Roma 123, Chiusi Scalo (SI) — Aperto tutti i giorni</p>
+    <a href="contatti.html" class="btn btn-outline">Orari &amp; Mappa</a>
+  </div>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-logo">Istanbul <span>Kebab</span></div>
+    <ul class="footer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="about.html">Chi Siamo</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+    <p>📍 Via Roma 123, Chiusi Scalo, Siena</p>
+    <p style="margin-top:.5rem;">&copy; 2026 Istanbul Kebab — Tutti i diritti riservati</p>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
